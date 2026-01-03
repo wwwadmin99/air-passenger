@@ -1,0 +1,17 @@
+.tickets {
+    width: 100%;
+}
+
+.icon__airplane {
+    width: 24px;
+}
+
+.airplane {
+    cursor:pointer;
+    background: honeydew;
+    padding: 1%;
+    border-radius: 10px;
+    position: fixed;
+    bottom: 20%;
+    right: 10%;
+}

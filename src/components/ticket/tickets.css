@@ -25,13 +25,18 @@
     flex-direction: column;
 }
 
-.ticket__summ__fovorite {
+.ticket__summ__favorite {
     display: flex;
     justify-content: space-between;
     gap: 2rem;
 }
 
-.fovorite {
+.favorite {
+    display: flex;
+    align-items: center;
+}
 
+.active {
+    background: red;
 }
 

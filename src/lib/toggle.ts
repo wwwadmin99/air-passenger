@@ -1,18 +1,20 @@
-type Toggle = {
-  arr: []
-}
+const eqeq = (a: unknown, b: unknown) => a === b
 
-export const toggleItems = (items, newItem) => {
-  let newItems = []
+type CompareFn = <T>(a: T, b: T) => boolean
 
-  const isItems = items.some((item) => item.id === newItem.id)
+export const toggleValue = <T>(array: Array<T>, value: T, compareFn: CompareFn = eqeq) => {
+  const result: Array<T> = []
+  let existed = false
 
-  if (isItems) {
-    const newItemsFiltered = items.filter((item) => item.id !== newItem.id)
-    newItems = [newItemsFiltered]
-  } else {
-    newItems = [...items, ...newItem]
-  }
+  array.forEach((element) => {
+    if (compareFn(element, value)) {
+      existed = true
+    } else {
+      result.push(element)
+    }
+  })
 
-  return newItems
+  if (!existed) result.push(value)
+
+  return result
 }

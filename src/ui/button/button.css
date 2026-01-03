@@ -1,4 +1,7 @@
 .button {
-    background: white ;
-    border:n
+    display: flex;
+    align-items: center;
+    padding: 20% 25%;
+
+
 }
