@@ -1,0 +1,42 @@
+.tickets {
+    color: black;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.flag__icon {
+    width: 24px;
+}
+
+.ticket {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.country {
+    display: flex;
+    gap: 1rem;
+}
+
+.country__capital {
+    display: flex;
+    flex-direction: column;
+}
+
+.ticket__summ__favorite {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.favorite {
+    display: flex;
+    align-items: center;
+}
+
+.active {
+    background: red;
+}
+
